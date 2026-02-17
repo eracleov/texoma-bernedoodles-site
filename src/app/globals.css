@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream-50: #FFFDF7;
+  --color-cream-100: #FFF9E8;
+  --color-cream-200: #FFF3D1;
+  --color-cream-300: #FFEBB3;
+  --color-cream-400: #FFE094;
+
+  --color-chocolate-50: #FDF8F4;
+  --color-chocolate-100: #F5E6D8;
+  --color-chocolate-200: #E8C9AD;
+  --color-chocolate-300: #D4A67A;
+  --color-chocolate-400: #B8804D;
+  --color-chocolate-500: #6B3A2A;
+  --color-chocolate-600: #5A3023;
+  --color-chocolate-700: #4A2518;
+  --color-chocolate-800: #3A1C12;
+  --color-chocolate-900: #2D1610;
+
+  --color-gold-50: #FFFBF0;
+  --color-gold-100: #FFF3D4;
+  --color-gold-200: #FFE6A8;
+  --color-gold-300: #FFD56D;
+  --color-gold-400: #D4A053;
+  --color-gold-500: #C4903D;
+  --color-gold-600: #A67830;
+  --color-gold-700: #876025;
+
+  --color-sage-50: #F4F7F4;
+  --color-sage-100: #E2EBE2;
+  --color-sage-200: #C5D7C5;
+  --color-sage-300: #A5BFA5;
+  --color-sage-400: #8BA888;
+  --color-sage-500: #6B8F68;
+  --color-sage-600: #557255;
+  --color-sage-700: #405840;
+
+  --font-sans: 'Nunito', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream-50);
+  color: var(--color-chocolate-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-gold-200);
+  color: var(--color-chocolate-800);
+}
+
+/* Swiper pagination dot overrides */
+.swiper-pagination-bullet {
+  background: white !important;
+  opacity: 0.6 !important;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  background: white !important;
+}
